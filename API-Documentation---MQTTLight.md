@@ -4,7 +4,7 @@
 MQTTLight(PubSubClient& client, const char* command_topic, const char* state_topic, 
           MQTTSwitchOnStateChangeCallback callback);
 ```
-This is a specific type of `MQTTSwitch` which provides additional methods for controlling lights, such as the brightness or the specific colour. 
+This is a specific type of `MQTTSwitch` which provides all the methods of `MQTTSwitch` as well as some additional methods for controlling lights, such as the brightness or the specific colour. 
 
 These additional features do not have to be used for the `MQTTLight` to work.
 
